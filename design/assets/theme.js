@@ -41,15 +41,23 @@
     if (!header || !menu || !nav) return;
     header.classList.add("menu-ready");
     menu.hidden = false;
+    const updateMenuLabel = () => {
+      const open = menu.getAttribute("aria-expanded") === "true";
+      const russian = root.lang === "ru";
+      menu.setAttribute("aria-label", open
+        ? (russian ? "Закрыть меню" : "Close menu")
+        : (russian ? "Открыть меню" : "Open menu"));
+    };
+    document.addEventListener("portfolio-language-change", updateMenuLabel);
     const close = () => {
       header.classList.remove("is-open");
       menu.setAttribute("aria-expanded", "false");
-      menu.setAttribute("aria-label", "Открыть меню");
+      updateMenuLabel();
     };
     menu.addEventListener("click", () => {
       const open = header.classList.toggle("is-open");
       menu.setAttribute("aria-expanded", String(open));
-      menu.setAttribute("aria-label", open ? "Закрыть меню" : "Открыть меню");
+      updateMenuLabel();
     });
     nav.addEventListener("click", (event) => {
       if (event.target.closest("a")) close();

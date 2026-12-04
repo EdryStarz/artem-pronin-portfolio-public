@@ -30,14 +30,17 @@
     toggle.hidden = false;
     toggle.disabled = reduce.matches || failed;
     toggle.setAttribute("aria-pressed", String(active()));
+    const russian = document.documentElement.lang === "ru";
     toggle.querySelector("span").textContent = active()
-      ? "Фон движется"
-      : "Фон на паузе";
-    toggle.title = failed
-      ? "Показан статичный фон: видео недоступно"
-      : reduce.matches
-        ? "Уменьшение движения включено в настройках устройства"
-        : "Включить или остановить анимацию";
+      ? (russian ? "Фон движется" : "Background playing")
+      : (russian ? "Фон на паузе" : "Background paused");
+    if (failed) {
+      toggle.title = russian ? "Показан статичный фон: видео недоступно" : "Static background: video unavailable";
+    } else if (reduce.matches) {
+      toggle.title = russian ? "Уменьшение движения включено в настройках устройства" : "Reduced motion is enabled in device settings";
+    } else {
+      toggle.title = russian ? "Включить или остановить анимацию" : "Play or pause background animation";
+    }
   }
   function sync() {
     const request = ++revision;
@@ -80,6 +83,7 @@
   });
   reduce.addEventListener("change", sync);
   document.addEventListener("visibilitychange", sync);
+  document.addEventListener("portfolio-language-change", updateControl);
   addEventListener("pagehide", () => {
     ++revision;
     video.pause();
