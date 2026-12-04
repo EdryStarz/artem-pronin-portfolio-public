@@ -33,11 +33,16 @@
     document.dispatchEvent(new Event("portfolio-language-change"));
   }
 
+  function explicitLanguage() {
+    const value = new URL(location.href).searchParams.get("lang");
+    return value === "ru" || value === "en" ? value : null;
+  }
+
   let savedLanguage;
   try {
     savedLanguage = localStorage.getItem(storageKey);
   } catch {}
-  apply(savedLanguage === "ru" ? "ru" : "en");
+  apply(explicitLanguage() || (savedLanguage === "ru" ? "ru" : "en"));
   button.hidden = false;
 
   button.addEventListener("click", () => {
@@ -45,13 +50,27 @@
     try {
       localStorage.setItem(storageKey, language);
     } catch {}
+    const url = new URL(location.href);
+    url.searchParams.set("lang", language);
+    history.replaceState(history.state, "", url);
     apply(language);
+  });
+
+  document.addEventListener("click", (event) => {
+    const link = event.target.closest?.("a[href]");
+    if (!link) return;
+    const url = new URL(link.href);
+    if (url.origin !== location.origin ||
+        !url.pathname.startsWith("/artem-pronin-portfolio-public/") ||
+        url.pathname === location.pathname) return;
+    url.searchParams.set("lang", root.lang);
+    link.href = url.href;
   });
 
   addEventListener("pageshow", (event) => {
     if (!event.persisted) return;
     try {
-      apply(localStorage.getItem(storageKey) === "ru" ? "ru" : "en");
+      apply(explicitLanguage() || (localStorage.getItem(storageKey) === "ru" ? "ru" : "en"));
     } catch {}
   });
 })();
