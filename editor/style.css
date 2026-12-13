@@ -4,3 +4,4 @@
 .editor .project-video::after { content: ""; position: absolute; inset: 0; border-radius: 18px; pointer-events: none; background: linear-gradient(180deg, #0b0d0b45 0%, transparent 24%, transparent 72%, #0b0d0b35 100%); }
 .editor .project:hover .project-video { transform: translateY(-5px); box-shadow: 0 30px 70px #00000088, 0 0 0 1px #d6e99b35; }
 .project-video video { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 17px; background: #121313; }
+.textlink+.textlink{margin-left:24px}
