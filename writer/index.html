@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en" data-theme="dark">
 <head>
-  <meta charset="utf-8">
+  <meta charset="utf-8"><link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="canonical" href="https://edrystarz.github.io/artem-pronin-portfolio-public/writer/"><meta property="og:type" content="website"><meta property="og:title" content="Artem Pronin — Screenwriter" data-ru-attrs="{&quot;content&quot;: &quot;Артём Пронин — сценарист&quot;}"><meta property="og:description" content="Artem Pronin’s screenwriting portfolio, featuring short-form scripts for YouTube and Reels and original genre screenplays." data-ru-attrs="{&quot;content&quot;: &quot;Портфолио сценариста Артёма Пронина: short-form, YouTube, Reels и авторские жанровые проекты.&quot;}"><meta property="og:image" content="https://edrystarz.github.io/artem-pronin-portfolio-public/og-image.png"><meta property="og:url" content="https://edrystarz.github.io/artem-pronin-portfolio-public/writer/"><meta name="twitter:card" content="summary_large_image">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Artem Pronin’s screenwriting portfolio, featuring short-form scripts for YouTube and Reels and original genre screenplays." data-ru-attrs="{&quot;content&quot;:&quot;Портфолио сценариста Артёма Пронина: short-form, YouTube, Reels и авторские жанровые проекты.&quot;}">
   <title data-ru-text="{&quot;0&quot;:&quot;Артём Пронин — сценарист&quot;}">Artem Pronin — Screenwriter</title>
@@ -26,7 +26,7 @@
       color-scheme: dark;
       --ink: #eef3fb;
       --muted: #9daabc;
-      --quiet: #69778a;
+      --quiet: #8493a8;
       --ground: #080c11;
       --surface: #10161f;
       --surface-2: #151d28;
@@ -50,7 +50,7 @@
         color-scheme: light;
         --ink: #111927;
         --muted: #526076;
-        --quiet: #7c8798;
+        --quiet: #5d697b;
         --ground: #f3f6fb;
         --surface: #ffffff;
         --surface-2: #e9eef7;
@@ -68,7 +68,7 @@
       color-scheme: light;
       --ink: #111927;
       --muted: #526076;
-      --quiet: #7c8798;
+      --quiet: #5d697b;
       --ground: #f3f6fb;
       --surface: #ffffff;
       --surface-2: #e9eef7;
@@ -334,6 +334,7 @@
     }
 
     .button.secondary:hover { border-color: var(--blue); box-shadow: none; }
+    :root:not([data-theme="light"]) .button:not(.secondary) { border-color: #3f58d8; background: #3f58d8; }
 
     .script-object {
       position: relative;
@@ -382,7 +383,7 @@
       border-bottom: 1px solid var(--line);
       color: var(--quiet);
       font-family: var(--mono);
-      font-size: 10px;
+      font-size: 12px;
       letter-spacing: .08em;
       text-transform: uppercase;
     }
@@ -425,7 +426,7 @@
       align-items: center;
       gap: 12px;
       color: var(--quiet);
-      font-size: 10px;
+      font-size: 12px;
       letter-spacing: .08em;
       text-transform: uppercase;
     }
@@ -453,7 +454,7 @@
       padding-right: 28px;
       color: var(--muted);
       font-family: var(--mono);
-      font-size: 11px;
+      font-size: 12px;
       letter-spacing: .1em;
       text-transform: uppercase;
       white-space: nowrap;
@@ -515,7 +516,7 @@
     .stat-index {
       color: var(--quiet);
       font-family: var(--mono);
-      font-size: 11px;
+      font-size: 12px;
       letter-spacing: .08em;
     }
 
@@ -544,7 +545,7 @@
     .text-link {
       color: var(--ink);
       font-family: var(--mono);
-      font-size: 11px;
+      font-size: 12px;
       font-weight: 600;
       letter-spacing: .06em;
       text-decoration-color: var(--blue);
@@ -597,7 +598,7 @@
       background: var(--surface);
     }
 
-    .script-number { color: var(--quiet); font-family: var(--mono); font-size: 11px; }
+    .script-number { color: var(--quiet); font-family: var(--mono); font-size: 12px; }
 
     .script-name {
       font-size: clamp(20px, 2.35vw, 30px);
@@ -649,7 +650,7 @@
       gap: 20px;
       color: var(--quiet);
       font-family: var(--mono);
-      font-size: 10px;
+      font-size: 12px;
       letter-spacing: .08em;
       text-transform: uppercase;
     }
@@ -674,7 +675,7 @@
     .tag {
       color: var(--gold);
       font-family: var(--mono);
-      font-size: 10px;
+      font-size: 12px;
       letter-spacing: .06em;
       text-transform: uppercase;
     }
@@ -708,7 +709,7 @@
     .craft-step span {
       color: var(--blue-soft);
       font-family: var(--mono);
-      font-size: 11px;
+      font-size: 12px;
     }
 
     .craft-step h3 { margin-bottom: 6px; font-size: 24px; letter-spacing: -.02em; }
@@ -726,7 +727,7 @@
       border: 1px solid var(--line);
       color: var(--muted);
       font-family: var(--mono);
-      font-size: 10px;
+      font-size: 12px;
       letter-spacing: .05em;
       text-transform: uppercase;
     }
@@ -787,7 +788,7 @@
     }
 
     .contact-link:hover { background: color-mix(in srgb, var(--surface-2) 74%, var(--blue)); }
-    .contact-label { color: var(--quiet); font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; }
+    .contact-label { color: var(--quiet); font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
     .contact-value { overflow-wrap: anywhere; font-size: 16px; }
 
     .footer {
@@ -800,7 +801,7 @@
       padding: 24px 0 38px;
       color: var(--quiet);
       font-family: var(--mono);
-      font-size: 10px;
+      font-size: 12px;
       letter-spacing: .06em;
       text-transform: uppercase;
     }
@@ -829,7 +830,7 @@
       margin-bottom: 46px;
     }
 
-    .dialog-kicker { color: var(--blue-soft); font-family: var(--mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; }
+    .dialog-kicker { color: var(--blue-soft); font-family: var(--mono); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; }
 
     .dialog-close {
       width: 36px;
@@ -852,8 +853,15 @@
     }
 
     .dialog-genre { margin-bottom: 34px; color: var(--muted); font-size: 18px; }
-    .dialog-note { margin-bottom: 28px; color: var(--quiet); font-family: var(--mono); font-size: 11px; line-height: 1.6; }
+    .dialog-note { margin-bottom: 28px; color: var(--quiet); font-family: var(--mono); font-size: 12px; line-height: 1.6; }
 
+    .dialog-logline { margin: -14px 0 24px; color: var(--ink); font-size: 16px; line-height: 1.5; }
+    .dialog-excerpt-label { margin-bottom: 10px; color: var(--muted); font-family: var(--mono); font-size: 12px; letter-spacing: .04em; }
+    .dialog-excerpt { max-height: min(42vh, 380px); margin: 0 0 28px; padding: 18px 20px; overflow: auto; border: 1px solid var(--line); background: var(--surface-2); color: var(--ink); font-family: var(--mono); font-size: 13px; line-height: 1.65; white-space: pre-wrap; overflow-wrap: anywhere; }
+    .dialog-excerpt:focus-visible { outline: 2px solid var(--blue-soft); outline-offset: 2px; }
+    dialog { max-height: calc(100dvh - 32px); overflow: auto; }
+
+    .text-link { display: inline-flex; align-items: center; min-height: 28px; }
     .sr-only {
       position: absolute;
       width: 1px;
@@ -911,7 +919,7 @@
       :root { --page: calc(100% - 24px); }
       .brand-mark { width: 32px; height: 32px; }
       .theme-toggle { width: 36px; height: 36px; }
-      .script-content { font-size: 10px; padding-left: 38px; }
+      .script-content { font-size: 12px; padding-left: 38px; }
       .character { margin-left: 26%; }
       .dialogue { width: 78%; margin-left: 12%; }
     }
@@ -931,7 +939,7 @@
 
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="#top" aria-label="Artem Pronin — back to top" data-ru-attrs="{&quot;aria-label&quot;:&quot;Артём Пронин — в начало страницы&quot;}">
+      <a class="brand" href="#top">
         <span class="brand-mark" aria-hidden="true">AP</span>
         <span class="brand-name" data-ru-text="{&quot;0&quot;:&quot;Артём Пронин&quot;}">Artem Pronin</span>
       </a>
@@ -1000,22 +1008,22 @@
       <div class="stats">
         <article class="stat">
           <span class="stat-index" data-ru-text="{&quot;0&quot;:&quot;01 / лучший ролик&quot;}">01 / Top video</span>
-          <strong class="stat-value" data-ru-text="{&quot;0&quot;:&quot;≈1,4 млн&quot;}">≈1.4M</strong>
+          <strong class="stat-value" data-ru-text="{&quot;0&quot;:&quot;1,4 млн&quot;}">1.4M</strong>
           <span class="stat-label" data-ru-text="{&quot;0&quot;:&quot;просмотров&quot;}">views</span>
         </article>
         <article class="stat">
           <span class="stat-index" data-ru-text="{&quot;0&quot;:&quot;02 / TikTok-проект&quot;}">02 / TikTok project</span>
-          <strong class="stat-value" data-ru-text="{&quot;0&quot;:&quot;47,6 тыс.&quot;}">47.6K</strong>
+          <strong class="stat-value" data-ru-text="{&quot;0&quot;:&quot;108,1 тыс.&quot;}">108.1K</strong>
           <span class="stat-label" data-ru-text="{&quot;0&quot;:&quot;лайков&quot;}">likes</span>
         </article>
         <article class="stat">
           <span class="stat-index" data-ru-text="{&quot;0&quot;:&quot;03 / аудитория&quot;}">03 / Audience</span>
-          <strong class="stat-value" data-ru-text="{&quot;0&quot;:&quot;4,4 тыс.+&quot;}">4.4K+</strong>
+          <strong class="stat-value" data-ru-text="{&quot;0&quot;:&quot;5,1 тыс.&quot;}">5.1K</strong>
           <span class="stat-label" data-ru-text="{&quot;0&quot;:&quot;подписчиков&quot;}">followers</span>
         </article>
       </div>
       <div class="results-note">
-        <span data-ru-text="{&quot;0&quot;:&quot;TikTok @fanhesusa · короткие форматы по контенту Хесуса&quot;}">TikTok @fanhesusa · Short-form videos based on Hesus’s content</span>
+        <span data-ru-text="{&quot;0&quot;:&quot;TikTok @fanhesusa · короткие форматы по контенту Хесуса · данные на 27.12.2026 · &quot;}">TikTok @fanhesusa · Short-form videos based on Hesus’s content · figures as of 27 Dec 2026 · <a class="text-link" href="../smm/assets/proof/tiktok-fanhesusa-2026-12-27.webp" target="_blank" rel="noreferrer" data-ru-text="{&quot;0&quot;:&quot;скриншот профиля&quot;}">profile screenshot</a></span>
         <a class="text-link" href="https://www.tiktok.com/@fanhesusa" target="_blank" rel="noreferrer" data-ru-text="{&quot;0&quot;:&quot;Смотреть проект ↗&quot;}">View project ↗</a>
       </div>
     </section>
@@ -1070,7 +1078,7 @@
             <h3>@fanhesusa</h3>
             <p data-ru-text="{&quot;0&quot;:&quot;Короткие драматургические, диалоговые и нарративные сценарии: хук с первых секунд, быстрый ввод в конфликт, темп и финальный акцент.&quot;}">Short dramatic, dialogue-led, and narrative scripts with an immediate hook, a quick setup for the conflict, and a strong closing beat.</p>
           </div>
-          <div class="experience-bottom"><span class="tag" data-ru-text="{&quot;0&quot;:&quot;4,4 тыс.+ · 47,6 тыс. · ≈1,4 млн&quot;}">4.4K+ · 47.6K · ≈1.4M</span><a class="text-link" href="https://www.tiktok.com/@fanhesusa" target="_blank" rel="noreferrer" data-ru-text="{&quot;0&quot;:&quot;Открыть ↗&quot;}">Open ↗</a></div>
+          <div class="experience-bottom"><span class="tag" data-ru-text="{&quot;0&quot;:&quot;5,1 тыс. · 108,1 тыс. · 1,4 млн&quot;}">5.1K · 108.1K · 1.4M</span><a class="text-link" href="https://www.tiktok.com/@fanhesusa" target="_blank" rel="noreferrer" data-ru-text="{&quot;0&quot;:&quot;Открыть ↗&quot;}">Open ↗</a></div>
         </article>
         <article class="experience-card">
           <div class="experience-meta"><span>Arna Sacman</span><span data-ru-text="{&quot;0&quot;:&quot;Reels / Батуми&quot;}">Reels / Batumi</span></div>
@@ -1161,10 +1169,14 @@
       </div>
       <h2 class="dialog-title" id="dialog-title"></h2>
       <p class="dialog-genre" id="dialog-genre"></p>
+      <p class="dialog-logline" id="dialog-logline" hidden></p>
+      <p class="dialog-excerpt-label" id="dialog-excerpt-label" hidden></p>
+      <pre class="dialog-excerpt" id="dialog-excerpt" tabindex="0" hidden></pre>
       <p class="dialog-note" data-ru-text="{&quot;0&quot;:&quot;Полный текст доступен в общей папке портфолио.&quot;}">The full script is available in the shared portfolio folder.</p>
       <a class="button" href="https://drive.google.com/drive/folders/1SHMNfFSE0tA2V6jUAkaCbs-krn0GyEQS" target="_blank" rel="noreferrer" data-ru-text="{&quot;0&quot;:&quot;Открыть в Google Drive ↗&quot;}">Open in Google Drive ↗</a>
     </div>
   </dialog>
+  <script type="application/json" id="script-data">{"A DREAMLIKE STORY OF A DREAMLIKE MAN": {"logline": {"en": "In a tavern full of mythical creatures, a couple pulls a robbery, and the hero known as Pumpkin is pulled through parallel universes.", "ru": "В забегаловке, полной мифических существ, пара устраивает ограбление, а героя по прозвищу Тыковка затягивает в параллельные вселенные."}, "lang": "ru", "pages": "", "excerpt": "Вечер. Забегаловка, полная мифических существ.\n\nГНОМ выпивает пиво и ставит кружку на барную стойку. ДРАКОН, сидящий рядом, берёт с барной стойки глаз и вставляет его в свою голову. Дракон поджигает коктейль и выпивает его.\n\nБАРМЕН протирает стаканы и смотрит на ДЕВУШКУ в углу, а напротив неё — МУЖЧИНА.\n\nМУЖЧИНА\nНу и что? Рестораны никогда не грабят, а почему бы и нет? Бары, винные магазины, бензоколонки — тебе всюду могут башку снести, если сунешься. А в ресторане ты ловишь их, можно сказать, практически с расстёгнутой ширинкой.\n\nДЕВУШКА\nИ уж точно в таких местах не проявляется фактор героизма.\n\nДевушка осматривает кафе. ФЕИ, ОРКИ, ВОЛШЕБНИКИ, ГНОМЫ пьют, едят, разговаривают друг с другом. УБОРЩИЦЫ собирают посуду.\n\nДЕВУШКА\nЯ готова. Давай, здесь и сейчас.\n\nМУЖЧИНА\nПомни, на тебе толпа, на мне всё остальное.\n\nОБА ДОСТАЮТ бластеры.\n\nДЕВУШКА\nЯ люблю тебя, Тыковка.\n\nМУЖЧИНА\nИ я люблю тебя, Зайка.\n\n[…]"}, "ROWANBERRY SWEATER": {"logline": {"en": "A rowanberry-colored sweater rises from a grave and hunts a man in his own home.", "ru": "Свитер рябинового цвета встаёт из могилы и охотится на мужчину в его собственном доме."}, "lang": "ru", "pages": "", "excerpt": "Ночь.\n\nСВИТЕР рябинового цвета восстаёт из-под земли на кладбище и взлетает.\n\nСМЕНА КАДРА:\n\nСвитер летает по городу и ищет свою жертву.\n\nСМЕНА КАДРА:\n\nСвитер влетает в окно.\n\nСМЕНА КАДРА:\n\nДом МУЖЧИНЫ. Ветер колышет занавески.\n\nСвитер начинает карикатурно драться с котами, словно мышонок Джерри избивает кота Тома. Мужчина крайне удивляется от происходящего.\n\nСМЕНА КАДРА:\n\nМужчина пытается позвонить знакомым, но у него не выходит, в его мобильном телефоне пропали все номера.\n\n[…]"}, "SNAFF": {"logline": {"en": "An experimental film about a couple trapped in addiction, told through split frames, music and visual rhymes.", "ru": "Экспериментальный фильм о паре, попавшей в зависимость: разделённый кадр, музыка и визуальные рифмы."}, "lang": "ru", "pages": "", "excerpt": "[…]\n\nСМЕНА КАДРА:\n\nЖИЛОЕ ПОМЕЩЕНИЕ. СВАДЬБА С ГОСТЯМИ\n\nОНИ ТАНЦУЮТ ВАЛЬС.\n\n(Он без галстука, она без чокера, в свадебном платье).\n\n[…]\n\nСМЕНА КАДРА:\n\nПарень и девушка засыпают.\n\nОДНА ТЁМНАЯ КОМНАТА, КРЕСЛО, СТОЛИК МЕЖДУ КРЕСЛОМ И ТЕЛЕВИЗОРОМ.\n\nРАЗДЕЛЕННЫЙ КАДР.\n\nПоявляются раздельно и синхронно в кресле. Берут пульты, щёлкают каналы (везде нет сигнала, кадр всё крупнее и крупнее).\n\nСУЩЕСТВО ПРЕРЫВАЕТ ЩЕЛКАНИЕ, герои останавливаются переключать каналы.\n\nСУЩЕСТВО\nГлавная твоя проблема в том, что ты думаешь, что стоит только захотеть, и ты бросишь, но это как сон. А сон нельзя остановить.\n\nСМЕНА КАДРА:\n\nКРУПНЫЙ ПЛАН. (БЕЗ РАЗДЕЛЕНИЯ КАДРА)\n\nТелевизор. На экране проявляется видео, где они просыпаются на кресле снова (те же кадры).\n\n[…]"}, "BLOOD & VELVET": {"logline": {"en": "Two former partners meet in a penthouse at night. She will return to the game only on her own terms.", "ru": "Двое бывших партнёров встречаются ночью в пентхаусе. Она вернётся в игру только на своих условиях."}, "lang": "en", "pages": "", "excerpt": "INT. LUXURY HOTEL PENTHOUSE – NIGHT\n\nThe city glows below. The suite is all marble and moonlight, a fortress of silence.\n\nISABELLA FERRARA (28) stands at the floor-to-ceiling window, heels off, drink in hand. Her black velvet dress clings to her like a secret.\n\nBehind her — the door opens with a SOFT CLICK.\n\nShe doesn't flinch.\n\nLUCA VALENTINI (35) — a living storm in a tailored suit — steps in like he owns the room.\n\nLUCA\nNice view. Shame you're staring at it alone.\n\nISABELLA\nNot alone. Just quiet. A luxury in this business.\n\nLUCA\nWe used to enjoy silence together.\n\nISABELLA (without turning)\nThen you opened your mouth and ruined it.\n\nLUCA\nI heard you're back in town. I thought... maybe you missed me.\n\nISABELLA\nI missed not knowing where you buried the bodies.\n\nLUCA\nIs that why you left? Because I kept you in the dark?\n\nISABELLA\nNo, Luca. I left because you set the whole damn house on fire, then asked me to hold the match.\n\nShe finally turns. Her eyes — steel and sorrow.\n\nLUCA\nYou ran.\n\nISABELLA\nYou lied.\n\nBoom. Standoff. Eyes locked. Neither willing to blink first."}, "THE NUMB MAN": {"logline": {"en": "", "ru": ""}, "lang": "ru", "pages": "", "excerpt": ""}, "__ui": {"label": {"en": {"ru": "Excerpt in the original language (Russian)", "en": "Excerpt"}, "ru": {"ru": "Отрывок в оригинале", "en": "Отрывок в оригинале (английский)"}}}}</script>
 
   <script>
     (() => {
@@ -1174,6 +1186,30 @@
       const dialog = document.querySelector('#script-dialog');
       const dialogTitle = document.querySelector('#dialog-title');
       const dialogGenre = document.querySelector('#dialog-genre');
+      const scriptData = JSON.parse(document.querySelector('#script-data').textContent);
+      const dialogLogline = document.querySelector('#dialog-logline');
+      const dialogLabel = document.querySelector('#dialog-excerpt-label');
+      const dialogExcerpt = document.querySelector('#dialog-excerpt');
+      let currentScript = null;
+      const renderDialog = () => {
+        if (!currentScript) return;
+        const info = scriptData[currentScript.dataset.title] || {};
+        const ui = root.lang === 'ru' ? 'ru' : 'en';
+        dialogTitle.textContent = currentScript.dataset.title;
+        dialogGenre.textContent = currentScript.dataset.genre;
+        const logline = info.logline && info.logline[ui];
+        dialogLogline.textContent = logline || '';
+        dialogLogline.hidden = !logline;
+        const hasExcerpt = Boolean(info.excerpt);
+        dialogExcerpt.hidden = dialogLabel.hidden = !hasExcerpt;
+        if (hasExcerpt) {
+          dialogExcerpt.textContent = info.excerpt;
+          dialogExcerpt.lang = info.lang;
+          const label = scriptData.__ui.label[ui][info.lang === 'ru' ? 'ru' : 'en'];
+          dialogLabel.textContent = label + (info.pages ? ' · ' + info.pages : '');
+        }
+      };
+      document.addEventListener('portfolio-language-change', renderDialog);
       const closeDialog = document.querySelector('.dialog-close');
       const copyButton = document.querySelector('#copy-email');
       const copyStatus = document.querySelector('#copy-status');
@@ -1224,8 +1260,8 @@
 
       document.querySelectorAll('.script-item').forEach((button) => {
         button.addEventListener('click', () => {
-          dialogTitle.textContent = button.dataset.title;
-          dialogGenre.textContent = button.dataset.genre;
+          currentScript = button;
+          renderDialog();
           dialog.showModal();
           closeDialog.focus();
         });

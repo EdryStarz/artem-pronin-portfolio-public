@@ -27,7 +27,7 @@
   function apply(language) {
     root.lang = language;
     changes.forEach((change) => change(language));
-    const label = language === "ru" ? "Переключить на английский" : "Switch to Russian";
+    const label = language === "ru" ? "EN / RU: переключить на английский" : "EN / RU: switch to Russian";
     button.setAttribute("aria-label", label);
     button.title = label;
     document.dispatchEvent(new Event("portfolio-language-change"));
