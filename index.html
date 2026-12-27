@@ -3,39 +3,85 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Artem Pronin’s work in design, social media, screenwriting, video editing, and software development." data-ru-attrs="{&quot;content&quot;:&quot;Работы Артёма Пронина в дизайне, SMM, сценаристике, монтаже и разработке.&quot;}">
+  <meta name="description" content="Artem Pronin: scriptwriter, video editor, SMM manager, designer and AI-assisted developer. Remote, based in Batumi, Georgia." data-ru-attrs="{&quot;content&quot;:&quot;Артём Пронин: сценарист, видеомонтажёр, SMM-менеджер, дизайнер и разработчик с ИИ. Удалённо, Батуми, Грузия.&quot;}">
   <title data-ru-text="{&quot;0&quot;:&quot;Артём Пронин — Портфолио&quot;}">Artem Pronin — Portfolio</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://edrystarz.github.io/artem-pronin-portfolio-public/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Artem Pronin — Portfolio" data-ru-attrs="{&quot;content&quot;:&quot;Артём Пронин — Портфолио&quot;}">
+  <meta property="og:description" content="Scriptwriter, video editor, SMM manager, designer and AI-assisted developer." data-ru-attrs="{&quot;content&quot;:&quot;Сценарист, видеомонтажёр, SMM-менеджер, дизайнер и разработчик с ИИ.&quot;}">
+  <meta property="og:image" content="https://edrystarz.github.io/artem-pronin-portfolio-public/og-image.png">
+  <meta property="og:url" content="https://edrystarz.github.io/artem-pronin-portfolio-public/">
+  <meta name="twitter:card" content="summary_large_image">
   <style>
     :root { color-scheme: light; background: #f6f5ee; color: #202823; font-family: system-ui, sans-serif; }
     * { box-sizing: border-box; }
     body { margin: 0; }
-    main { width: min(100% - 2.5rem, 55rem); margin: auto; padding: clamp(3rem, 10vh, 7rem) 0; }
-    header { margin-bottom: clamp(2rem, 7vh, 5rem); }
-    header p { font-size: 1rem; margin: 0 0 1rem; }
-    h1 { margin: 0; font: 500 clamp(2.9rem, 10vw, 6.8rem)/1.02 Georgia, serif; letter-spacing: -.055em; }
-    ul { list-style: none; padding: 0; border-top: 1px solid #9baba0; }
+    main { width: min(100% - 2.5rem, 55rem); margin: auto; padding: clamp(2.5rem, 8vh, 5rem) 0; }
+    header { margin-bottom: clamp(2rem, 6vh, 3.5rem); }
+    .top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: clamp(1.5rem, 5vh, 3rem); }
+    .top p { font-size: 1rem; margin: 0; color: #3f5445; }
+    .intro { display: flex; align-items: center; gap: clamp(1rem, 4vw, 2rem); }
+    .portrait { position: relative; flex: none; width: clamp(5.5rem, 22vw, 9rem); aspect-ratio: 1; border-radius: 50%; overflow: hidden; background: #dfe6d6; border: 1px solid #9baba0; display: grid; place-items: center; font: 500 clamp(1.8rem, 7vw, 3rem) Georgia, serif; color: #305c42; }
+    .portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    h1 { margin: 0; font: 500 clamp(2.6rem, 9vw, 6rem)/1.02 Georgia, serif; letter-spacing: -.055em; }
+    .lead { max-width: 40rem; margin: clamp(1.25rem, 4vh, 2rem) 0 0; font-size: clamp(1.05rem, 2.6vw, 1.3rem); line-height: 1.5; }
+    .proof { margin: 1rem 0 0; font-size: .95rem; color: #3f5445; }
+    .proof a { color: #305c42; }
+    .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+    .actions a { display: inline-flex; align-items: center; min-height: 44px; padding: .6rem 1rem; border: 1px solid #305c42; border-radius: .3rem; font-size: 1rem; text-decoration: none; color: #305c42; }
+    .actions a.primary { background: #305c42; color: #fff; }
+    .actions a:hover, .actions a:focus-visible { background: #e7ecdf; color: #202823; }
+    .actions a.primary:hover, .actions a.primary:focus-visible { background: #254a34; color: #fff; }
+    h2 { margin: clamp(2rem, 6vh, 3.5rem) 0 .75rem; font: 500 1.1rem system-ui, sans-serif; color: #3f5445; letter-spacing: .02em; }
+    ul { list-style: none; padding: 0; margin: 0; border-top: 1px solid #9baba0; }
     li { border-bottom: 1px solid #9baba0; }
-    a { display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+    nav a { display: flex; justify-content: space-between; align-items: center; gap: 1rem;
         color: inherit; text-decoration: none; padding: 1rem .25rem; font-size: clamp(1.2rem, 3vw, 1.65rem); }
-    a span { color: #526957; }
-    a:hover, a:focus-visible { color: #305c42; background: #e7ecdf; }
+    nav a small { display: block; margin-top: .2rem; font-size: .9rem; color: #3f5445; }
+    nav a span { color: #3f5445; }
+    nav a:hover, nav a:focus-visible { color: #305c42; background: #e7ecdf; }
     a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+    .contacts { display: grid; gap: .5rem; margin: 0; font-size: 1.05rem; }
+    .contacts a { color: #305c42; }
+    footer { margin-top: 3rem; font-size: .85rem; color: #3f5445; }
   </style>
 <link rel="stylesheet" href="./language.css">
   <script src="./language.js" defer></script>
 </head>
 <body>
-  <main>
-    <header><button class="language-switch" type="button" hidden><span lang="en">EN</span><span aria-hidden="true">/</span><span lang="ru">RU</span></button><p data-ru-text="{&quot;0&quot;:&quot;Портфолио&quot;}">Portfolio</p><h1 data-ru-text="{&quot;0&quot;:&quot;Артём Пронин&quot;}">Artem Pronin</h1></header>
+  <main id="main">
+    <header>
+      <div class="top">
+        <p data-ru-text="{&quot;0&quot;:&quot;Портфолио · Батуми, Грузия · удалённо&quot;}">Portfolio · Batumi, Georgia · remote</p>
+        <button class="language-switch" type="button" hidden><span lang="en">EN</span><span aria-hidden="true">/</span><span lang="ru">RU</span></button>
+      </div>
+      <div class="intro">
+        <div class="portrait"><span aria-hidden="true">AP</span><img src="portrait.webp" width="144" height="144" alt="Artem Pronin" data-ru-attrs="{&quot;alt&quot;:&quot;Артём Пронин&quot;}" onerror="this.remove()"></div>
+        <h1 data-ru-text="{&quot;0&quot;:&quot;Артём Пронин&quot;}">Artem Pronin</h1>
+      </div>
+      <p class="lead" data-ru-text="{&quot;0&quot;:&quot;Сценарист, видеомонтажёр, SMM-менеджер, дизайнер и разработчик с ИИ. Работаю удалённо из Батуми.&quot;}">Scriptwriter, video editor, SMM manager, designer and AI-assisted developer. I work remotely from Batumi, Georgia.</p>
+      <p class="proof" data-ru-text="{&quot;0&quot;:&quot;TikTok @fanhesusa: 5 121 подписчик · 108,1 тыс. лайков · лучший ролик 1,4 млн просмотров (на 27.12.2026). &quot;}">TikTok @fanhesusa: 5,121 followers · 108.1K likes · top video 1.4M views (27 Dec 2026). <a href="smm/#p" data-ru-text="{&quot;0&quot;:&quot;Скриншот&quot;}">Screenshot</a></p>
+      <div class="actions">
+        <a class="primary" href="https://t.me/kirashade">Telegram @kirashade</a>
+        <a href="mailto:edrystarz@gmail.com">edrystarz@gmail.com</a>
+        <a href="cv/artem-pronin-cv-en.pdf" data-ru-text="{&quot;0&quot;:&quot;Резюме PDF · английский&quot;}">Resume PDF · English</a>
+        <a href="cv/artem-pronin-cv-ru.pdf" lang="ru">Резюме PDF · русский</a>
+      </div>
+    </header>
+    <h2 data-ru-text="{&quot;0&quot;:&quot;Выберите направление&quot;}">Choose a discipline</h2>
     <nav aria-label="Portfolio by discipline" data-ru-attrs="{&quot;aria-label&quot;:&quot;Портфолио по направлениям&quot;}">
       <ul>
-        <li><a href="design/" data-ru-text="{&quot;0&quot;:&quot;Цифровой и продуктовый дизайн &quot;}">Digital &amp; product design <span aria-hidden="true">↗</span></a></li>
-        <li><a href="smm/">SMM <span aria-hidden="true">↗</span></a></li>
-        <li><a href="writer/" data-ru-text="{&quot;0&quot;:&quot;Сценарии &quot;}">Screenwriting <span aria-hidden="true">↗</span></a></li>
-        <li><a href="editor/" data-ru-text="{&quot;0&quot;:&quot;Видеомонтаж &quot;}">Video editing <span aria-hidden="true">↗</span></a></li>
-        <li><a href="developer/" data-ru-text="{&quot;0&quot;:&quot;Разработка &quot;}">Software development <span aria-hidden="true">↗</span></a></li>
+        <li><a href="design/"><div><span style="color:inherit" data-ru-text="{&quot;0&quot;:&quot;Цифровой и продуктовый дизайн&quot;}">Digital &amp; product design</span><small data-ru-text="{&quot;0&quot;:&quot;Интерфейсы, визуальные системы, редакционные иллюстрации&quot;}">Interfaces, visual systems, editorial illustration</small></div> <span aria-hidden="true">↗</span></a></li>
+        <li><a href="smm/"><div><span style="color:inherit">SMM</span><small data-ru-text="{&quot;0&quot;:&quot;Контент-системы, рост Telegram и TikTok&quot;}">Content systems, Telegram and TikTok growth</small></div> <span aria-hidden="true">↗</span></a></li>
+        <li><a href="writer/"><div><span style="color:inherit" data-ru-text="{&quot;0&quot;:&quot;Сценарии&quot;}">Screenwriting</span><small data-ru-text="{&quot;0&quot;:&quot;Короткие форматы и пять авторских сценариев&quot;}">Short-form scripts and five original screenplays</small></div> <span aria-hidden="true">↗</span></a></li>
+        <li><a href="editor/"><div><span style="color:inherit" data-ru-text="{&quot;0&quot;:&quot;Видеомонтаж&quot;}">Video editing</span><small data-ru-text="{&quot;0&quot;:&quot;YouTube, Reels, TikTok и Shorts&quot;}">YouTube, Reels, TikTok and Shorts</small></div> <span aria-hidden="true">↗</span></a></li>
+        <li><a href="developer/"><div><span style="color:inherit" data-ru-text="{&quot;0&quot;:&quot;Разработка&quot;}">Software development</span><small data-ru-text="{&quot;0&quot;:&quot;Инструменты, расширения и игры с помощью ИИ&quot;}">Tools, extensions and games built with AI assistance</small></div> <span aria-hidden="true">↗</span></a></li>
       </ul>
     </nav>
+    <h2 data-ru-text="{&quot;0&quot;:&quot;Контакты&quot;}">Contact</h2>
+    <p class="contacts"><span data-ru-text="{&quot;0&quot;:&quot;Открыт к удалённой работе · UTC+4 · русский (родной), английский (B1)&quot;}">Open to remote work · UTC+4 · Russian (native), English (B1)</span><span><a href="https://t.me/kirashade">Telegram @kirashade</a> · <a href="mailto:edrystarz@gmail.com">edrystarz@gmail.com</a> · <a href="https://github.com/EdryStarz">GitHub</a> · <a href="https://www.artstation.com/kirashade">ArtStation</a></span></p>
+    <footer data-ru-text="{&quot;0&quot;:&quot;Образование: МРМТ, кинотехник. Резюме есть на английском и русском.&quot;}">Education: MRMT, film technician. Resume available in English and Russian.</footer>
   </main>
 </body>
 </html>

@@ -1,0 +1,31 @@
+.showreel-head {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 24px 60px;
+  align-items: end;
+  margin-bottom: 40px;
+}
+
+.showreel-head .intro {
+  margin-top: 0;
+}
+
+.showreel-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: var(--panel);
+}
+
+.showreel-video:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 5px;
+}
+
+@media (max-width: 768px) {
+  .showreel-head {
+    grid-template-columns: 1fr;
+    margin-bottom: 28px;
+  }
+}
